@@ -9,11 +9,11 @@ class ComponenteBicicletaSeeder extends Seeder
 {
     public function run(): void
     {
-        // Tacx NEO2 (id_bicicleta = 1)
+     
         DB::table('componentes_bicicleta')->insert([
             [
                 'id_bicicleta' => 1,
-                'id_tipo_componente' => 1, // Cadena
+                'id_tipo_componente' => 1, 
                 'marca' => 'Shimano',
                 'modelo' => 'XT',
                 'especificacion' => null,
@@ -26,7 +26,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 1,
-                'id_tipo_componente' => 7, // Cassette
+                'id_tipo_componente' => 7, 
                 'marca' => 'Shimano',
                 'modelo' => 'XT',
                 'especificacion' => '11-28',
@@ -39,7 +39,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 1,
-                'id_tipo_componente' => 4, // Ruedas
+                'id_tipo_componente' => 4, 
                 'marca' => 'Tacx',
                 'modelo' => 'NeoWheel',
                 'especificacion' => null,
@@ -52,11 +52,11 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
         ]);
 
-        // Stevens A (id_bicicleta = 2)
+
         DB::table('componentes_bicicleta')->insert([
             [
                 'id_bicicleta' => 2,
-                'id_tipo_componente' => 1, // Cadena
+                'id_tipo_componente' => 1, 
                 'marca' => 'Shimano',
                 'modelo' => 'Durace',
                 'especificacion' => null,
@@ -69,7 +69,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 2,
-                'id_tipo_componente' => 7, // Cassette
+                'id_tipo_componente' => 7, 
                 'marca' => 'Shimano',
                 'modelo' => 'Durace',
                 'especificacion' => '11-25',
@@ -82,7 +82,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 2,
-                'id_tipo_componente' => 4, // Ruedas
+                'id_tipo_componente' => 4, 
                 'marca' => 'Campagnolo',
                 'modelo' => 'Shamal',
                 'especificacion' => '700c',
@@ -95,11 +95,11 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
         ]);
 
-        // Stevens B (id_bicicleta = 3)
+
         DB::table('componentes_bicicleta')->insert([
             [
                 'id_bicicleta' => 3,
-                'id_tipo_componente' => 1, // Cadena
+                'id_tipo_componente' => 1, 
                 'marca' => 'Shimano',
                 'modelo' => 'Durace',
                 'especificacion' => null,
@@ -112,7 +112,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 3,
-                'id_tipo_componente' => 7, // Cassette
+                'id_tipo_componente' => 7, 
                 'marca' => 'Shimano',
                 'modelo' => 'Durace',
                 'especificacion' => '11-28',
@@ -125,7 +125,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 3,
-                'id_tipo_componente' => 4, // Ruedas
+                'id_tipo_componente' => 4, 
                 'marca' => 'Velozer',
                 'modelo' => 'Tubular',
                 'especificacion' => '700c',
@@ -138,11 +138,11 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
         ]);
 
-        // Kuota (id_bicicleta = 4)
+
         DB::table('componentes_bicicleta')->insert([
             [
                 'id_bicicleta' => 4,
-                'id_tipo_componente' => 1, // Cadena
+                'id_tipo_componente' => 1, 
                 'marca' => 'Shimano',
                 'modelo' => 'Tiagra',
                 'especificacion' => null,
@@ -155,7 +155,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 4,
-                'id_tipo_componente' => 7, // Cassette
+                'id_tipo_componente' => 7,
                 'marca' => 'Shimano',
                 'modelo' => 'Tiagra',
                 'especificacion' => '12-28',
@@ -168,7 +168,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 4,
-                'id_tipo_componente' => 4, // Ruedas
+                'id_tipo_componente' => 4,
                 'marca' => 'Mavic',
                 'modelo' => 'Ksyrium',
                 'especificacion' => '700c',
@@ -181,11 +181,11 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
         ]);
 
-        // MTB (id_bicicleta = 5)
+  
         DB::table('componentes_bicicleta')->insert([
             [
                 'id_bicicleta' => 5,
-                'id_tipo_componente' => 1, // Cadena
+                'id_tipo_componente' => 1,
                 'marca' => 'Shimano',
                 'modelo' => 'Alivio',
                 'especificacion' => null,
@@ -198,7 +198,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 5,
-                'id_tipo_componente' => 7, // Cassette
+                'id_tipo_componente' => 7, 
                 'marca' => 'Shimano',
                 'modelo' => 'Alivio',
                 'especificacion' => '32-12',
@@ -211,7 +211,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 5,
-                'id_tipo_componente' => 4, // Ruedas
+                'id_tipo_componente' => 4,
                 'marca' => 'Diamondback',
                 'modelo' => '26',
                 'especificacion' => '26',
@@ -224,11 +224,11 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
         ]);
 
-        // MTB Electrica (id_bicicleta = 6)
+   
         DB::table('componentes_bicicleta')->insert([
             [
                 'id_bicicleta' => 6,
-                'id_tipo_componente' => 1, // Cadena
+                'id_tipo_componente' => 1, 
                 'marca' => 'Shimano',
                 'modelo' => 'Alivio',
                 'especificacion' => null,
@@ -241,7 +241,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 6,
-                'id_tipo_componente' => 7, // Cassette
+                'id_tipo_componente' => 7, 
                 'marca' => 'Shimano',
                 'modelo' => 'Alivio',
                 'especificacion' => '32-12',
@@ -254,7 +254,7 @@ class ComponenteBicicletaSeeder extends Seeder
             ],
             [
                 'id_bicicleta' => 6,
-                'id_tipo_componente' => 4, // Ruedas
+                'id_tipo_componente' => 4, 
                 'marca' => 'Diamondback',
                 'modelo' => '26',
                 'especificacion' => '26',

@@ -72,7 +72,7 @@ public function crearSesionConBloques()
     // Todos los bloques
     $bloques = BloqueEntrenamiento::all();
 
-    // ✅ PLANES del usuario (para crear nueva sesión)
+    // Planes del usuario 
     $planes = PlanEntrenamiento::where('id_ciclista', $userId)->get();
 
     return view('form.crearSesionBloqueEntrenamiento', compact('sesiones', 'bloques', 'planes'));
@@ -110,7 +110,6 @@ public function store(Request $request)
         $idSesion = $request->id_sesion_entrenamiento;
     }
 
-    // ✅ VALIDACIÓN CORREGIDA - Usa 'bloques_ids' en lugar de 'bloques'
     $request->validate([
         'bloques_ids' => 'required|array|min:1',
         'bloques_ids.*' => 'exists:bloque_entrenamiento,id',

@@ -90,12 +90,12 @@ Route::get('/sesionbloque', [SesionBloqueController::class, 'mostrarSesionBloque
 
 // Vistas
 Route::get('/sesionbloque/crear', [SesionBloqueController::class, 'crearSesionConBloques'])
-    ->name('relaciones.crear')  // ← AÑADE ESTO
+    ->name('relaciones.crear')  
     ->middleware('auth');
 
 // Guardar relación
 Route::post('/sesion-bloque/crear', [SesionBloqueController::class, 'store'])
-    ->name('relaciones.store')  // ← ESTE ES EL NOMBRE QUE BUSCAS
+    ->name('relaciones.store')  
     ->middleware('auth');
 
 // API para obtener sesiones con bloques
@@ -124,7 +124,7 @@ Route::get('/resultado/crear', [ResultadoController::class, 'create'])
 
 // Guardar un nuevo resultado en la tabla entrenamientos
 Route::post('/resultado/crear', [ResultadoController::class, 'store'])
-    ->name('resultado.guardar')  // ← Nombre diferente para POST
+    ->name('resultado.guardar')  
     ->middleware('auth');
 
 // Ver detalle de un resultado específico

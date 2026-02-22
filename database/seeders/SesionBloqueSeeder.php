@@ -12,7 +12,7 @@ class SesionBloqueSeeder extends Seeder
         DB::table('sesion_bloque')->truncate();
 
         DB::table('sesion_bloque')->insert([
-            // Bloques para sesiones del ciclista 1 (plan 1)
+
             [
                 'id_sesion_entrenamiento' => 1,
                 'id_bloque_entrenamiento' => 1,
@@ -56,7 +56,7 @@ class SesionBloqueSeeder extends Seeder
                 'repeticiones' => 1
             ],
 
-            // 🔥 NUEVOS BLOQUES PARA EL CICLISTA 2 (plan 2 → sesión 3)
+
             [
                 'id_sesion_entrenamiento' => 3,
                 'id_bloque_entrenamiento' => 1,

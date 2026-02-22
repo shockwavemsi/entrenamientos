@@ -53,7 +53,7 @@ class PlanEntrenamientoController extends Controller
 
     public function create()
     {
-        return view('menu.planCrear');
+        return view('form.planCrear');
     }
     public function store(Request $request)
     {
@@ -67,7 +67,7 @@ class PlanEntrenamientoController extends Controller
             'activo' => $request->activo
         ]);
 
-        return redirect('/bienvenida'); // o donde quieras volver
+        return redirect('/bienvenida');
     }
     public function show(string $id)
     {

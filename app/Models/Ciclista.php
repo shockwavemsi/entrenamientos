@@ -2,7 +2,7 @@
 
 namespace App\Models;
 
-use Illuminate\Foundation\Auth\User as Authenticatable; // <--- importante
+use Illuminate\Foundation\Auth\User as Authenticatable;
 
 class Ciclista extends Authenticatable
 {

@@ -21,7 +21,7 @@ class HistoricoCiclista extends Model
         'comentario'
     ];
 
-    public $timestamps = false; // tu tabla NO tiene created_at ni updated_at
+    public $timestamps = false;
 
     public function ciclista()
     {

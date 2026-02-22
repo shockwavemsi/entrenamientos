@@ -6,13 +6,11 @@ use Illuminate\Database\Eloquent\Model;
 
 class PlanEntrenamiento extends Model
 {
-    // Nombre real de la tabla (Laravel intentaría usar "plan_entrenamientos")
+
     protected $table = 'plan_entrenamiento';
 
-    // La tabla NO tiene timestamps
     public $timestamps = false;
 
-    // Campos que se pueden asignar masivamente
     protected $fillable = [
         'id_ciclista',
         'nombre',

@@ -55,7 +55,7 @@ class SesionEntrenamientoController extends Controller
         // Obtener los planes del ciclista logueado
         $planes = PlanEntrenamiento::where('id_ciclista', Auth::id())->get();
 
-        return view('menu.sesionCrear', compact('planes')); //['planes' => $planes]
+        return view('form.sesionCrear', compact('planes'));
     }
 
     /**
@@ -65,13 +65,13 @@ class SesionEntrenamientoController extends Controller
     {
         SesionEntrenamiento::create([
             'id_ciclista' => Auth::id(),
-            'id_plan' => $request->id_plan,   // ← IMPORTANTE
+            'id_plan' => $request->id_plan,
             'nombre' => $request->nombre,
             'fecha' => $request->fecha,
             'descripcion' => $request->descripcion,
             'completada' => $request->completada
         ]);
-        return redirect('/bienvenida'); // o /bienvenida
+        return redirect('/sesion');
     }
 
     public function show(string $id)

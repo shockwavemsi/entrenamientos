@@ -17,13 +17,13 @@ return new class extends Migration
 
     $table->foreign('id_sesion_entrenamiento')
         ->references('id')
-        ->on('sesion_entrenamientos')   // ← CORREGIDO
+        ->on('sesion_entrenamientos')  
         ->onDelete('cascade')
         ->onUpdate('cascade');
 
     $table->foreign('id_bloque_entrenamiento')
         ->references('id')
-        ->on('bloque_entrenamiento')    // ← esta sí existe en singular
+        ->on('bloque_entrenamiento')    
         ->onDelete('cascade')
         ->onUpdate('cascade');
 });

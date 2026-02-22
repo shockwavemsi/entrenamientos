@@ -151,7 +151,7 @@ class SesionEntrenamientoSeeder extends Seeder
                 'completada' => 1,
             ],
 
-            // PLAN 2
+
             [
                 'id_plan' => 2,
                 'fecha' => '2026-01-20',

@@ -23,7 +23,7 @@ class CreateCiclistasTable extends Migration
             $table->string('email')->unique();
             $table->string('password');
             $table->timestamps();
-        }); // crea ya la tabla ciclista en MYSQL.
+        });
     }
 
     /**

@@ -26,7 +26,7 @@ class DatabaseSeeder extends Seeder
         $this->call(TipoComponenteSeeder::class);
         $this->call(BicicletaSeeder::class);
         $this->call(ComponenteBicicletaSeeder::class);
-        // falta Entrenamiento seeder
+        // falta Entrenamiento seeder, no lo pongo porque por defecto no se crean resultados
 
 
     }

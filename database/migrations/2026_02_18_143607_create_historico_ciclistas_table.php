@@ -29,7 +29,7 @@ return new class extends Migration
                 ->references('id')
                 ->on('ciclista')
                 ->onDelete('cascade')
-                ->onUpdate('cascade'); // asi cuando se borra el ciclista se elimina tambien el historico coclista al que estaba ligado
+                ->onUpdate('cascade');
 
             // Unique constraint
             $table->unique(['id_ciclista', 'fecha'], 'uq_ciclista_fecha');

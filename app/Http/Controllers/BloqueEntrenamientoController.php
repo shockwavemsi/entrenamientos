@@ -41,7 +41,7 @@ class BloqueEntrenamientoController extends Controller
         ->join('sesion_bloque', 'sesion_bloque.id_bloque_entrenamiento', '=', 'bloque_entrenamiento.id')
         ->join('sesion_entrenamientos', 'sesion_entrenamientos.id', '=', 'sesion_bloque.id_sesion_entrenamiento')
         ->join('plan_entrenamiento', 'plan_entrenamiento.id', '=', 'sesion_entrenamientos.id_plan')
-        ->where('plan_entrenamiento.id_ciclista', $userId)   // ⭐ FILTRO POR USUARIO
+        ->where('plan_entrenamiento.id_ciclista', $userId)
         ->orderBy('sesion_bloque.orden')
         ->get();
 
