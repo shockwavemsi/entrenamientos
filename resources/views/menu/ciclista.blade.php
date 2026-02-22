@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="{{ asset('css/global.css') }}">
     <link rel="stylesheet" href="{{ asset('css/menu.css') }}">
     <link rel="stylesheet" href="{{ asset('css/vistas/ciclista.css') }}">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
     <title>Ciclista</title>
 </head>
 <body>

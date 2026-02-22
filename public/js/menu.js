@@ -1,49 +1,81 @@
 document.addEventListener("DOMContentLoaded", () => {
-    const menuContainer = document.getElementById("menu");
+  const menuContainer = document.getElementById("menu");
 
-    fetch("/menu.json")
-        .then((response) => response.json())
-        .then((data) => renderMenu(data, menuContainer))
-        .catch((error) => console.error("Error cargando el menú:", error));
+  fetch("/menu.json")
+    .then((response) => response.json())
+    .then((data) => renderMenu(data, menuContainer))
+    .catch((error) => console.error("Error cargando el menú:", error));
 });
 
 function renderMenu(items, container) {
-    items.forEach((item) => {
-        const li = document.createElement("li");
+  items.forEach((item) => {
+    const li = document.createElement("li");
 
-        const link = document.createElement("a");
-        link.textContent = item.name;
-        link.href = item.url || "#";
-        li.appendChild(link);
+    const link = document.createElement("a");
+    link.textContent = item.name;
+    link.href = item.url || "#";
+    li.appendChild(link);
 
-        // Si tiene hijos → submenú
-        if (item.children && item.children.length > 0) {
-            li.classList.add("has-children");
+    if (item.children && item.children.length > 0) {
+      li.classList.add("has-children");
 
-            const subUl = document.createElement("ul");
-            subUl.classList.add("submenu");
+      const subUl = document.createElement("ul");
+      subUl.classList.add("submenu");
 
-            item.children.forEach((child) => {
-                const subLi = document.createElement("li");
-                const subLink = document.createElement("a");
+      item.children.forEach((child) => {
+        const subLi = document.createElement("li");
 
-                subLink.textContent = child.name;
-                subLink.href = child.url;
+        // CASO ESPECIAL: Cerrar Sesión
+        if (child.name === "Cerrar Sesión") {
+          const logoutLink = document.createElement("a");
+          logoutLink.textContent = child.name;
+          logoutLink.href = "#";
+          logoutLink.className = "logout-link";
 
-                subLi.appendChild(subLink);
-                subUl.appendChild(subLi);
-            });
+          logoutLink.addEventListener("click", function (e) {
+            e.preventDefault();
 
-            li.appendChild(subUl);
+            if (this.disabled) return;
+            this.disabled = true;
+            this.style.opacity = "0.5";
 
-            // Evento para abrir/cerrar submenú
-            link.addEventListener("click", (e) => {
-                e.preventDefault();
-                subUl.classList.toggle("show-submenu");
-                li.classList.toggle("open");
-            });
+            const form = document.createElement("form");
+            form.method = "POST";
+            form.action = "/logout";
+            form.style.display = "none";
+
+            const csrfInput = document.createElement("input");
+            csrfInput.type = "hidden";
+            csrfInput.name = "_token";
+            csrfInput.value = document.querySelector(
+              'meta[name="csrf-token"]',
+            ).content;
+
+            form.appendChild(csrfInput);
+            document.body.appendChild(form);
+            form.submit();
+          });
+
+          subLi.appendChild(logoutLink);
+        } else {
+          const subLink = document.createElement("a");
+          subLink.textContent = child.name;
+          subLink.href = child.url;
+          subLi.appendChild(subLink);
         }
 
-        container.appendChild(li);
-    });
+        subUl.appendChild(subLi);
+      });
+
+      li.appendChild(subUl);
+
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        subUl.classList.toggle("show-submenu");
+        li.classList.toggle("open");
+      });
+    }
+
+    container.appendChild(li);
+  });
 }

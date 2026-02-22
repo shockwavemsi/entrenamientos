@@ -11,9 +11,6 @@
 </head>
 
 <body>
-    <form action="{{ route('logout') }}" method="POST">
-    @csrf
-    <button type="submit">Cerrar sesión</button>
 </form>
     <script src="{{ asset('js/menu.js') }}"></script>
     <div id="menu"></div>
