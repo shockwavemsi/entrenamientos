@@ -35,6 +35,7 @@ class PlanEntrenamientoController extends Controller
 
         return response()->json(['message' => 'Plan eliminada correctamente']);
     }
+
     public function update(Request $request, $id)
     {
         $plan = PlanEntrenamiento::findOrFail($id);
@@ -55,6 +56,7 @@ class PlanEntrenamientoController extends Controller
     {
         return view('form.planCrear');
     }
+
     public function store(Request $request)
     {
         PlanEntrenamiento::create([
@@ -67,15 +69,10 @@ class PlanEntrenamientoController extends Controller
             'activo' => $request->activo
         ]);
 
-        return redirect('/bienvenida');
+        return redirect('/plan');
     }
-    public function show(string $id)
-    {
-    }
-    public function edit(string $id)
-    {
-    }
-    public function destroy(string $id)
-    {
-    }
+
+    public function show(string $id) {}
+    public function edit(string $id) {}
+    public function destroy(string $id) {}
 }
