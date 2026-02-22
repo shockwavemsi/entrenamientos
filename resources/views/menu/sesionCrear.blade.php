@@ -40,7 +40,6 @@
         <button type="submit">Crear sesión</button>
         <a href="/sesion">Ir a Sesiones →</a>
     </form>
-    <a href="/bienvenida">← Volver al menú</a>
 
 </body>
 

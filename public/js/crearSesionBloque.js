@@ -1,8 +1,5 @@
-// js/crearSesionBloque.js
 
-// ======== FUNCIÓN PARA CAMBIAR ENTRE SESIÓN EXISTENTE Y NUEVA ========
 function toggleSesionForm() {
-    // Obtener el radio seleccionado
     const radios = document.getElementsByName("tipo_sesion");
     let tipoSeleccionado = "existente";
 
@@ -15,7 +12,6 @@ function toggleSesionForm() {
 
     console.log("Tipo seleccionado:", tipoSeleccionado);
 
-    // Obtener los contenedores
     const existente = document.getElementById("sesion-existente");
     const nueva = document.getElementById("sesion-nueva");
 
@@ -25,7 +21,6 @@ function toggleSesionForm() {
     }
 
     if (tipoSeleccionado === "existente") {
-        // Mostrar sesión existente, ocultar nueva
         existente.classList.remove("hidden");
         nueva.classList.add("hidden");
 

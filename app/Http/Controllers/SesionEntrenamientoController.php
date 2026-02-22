@@ -18,7 +18,7 @@ class SesionEntrenamientoController extends Controller
 
         // Leer offset y limit de la URL
         $offset = $request->query('offset', 0);
-        $limit = $request->query('limit', 2);
+        $limit = $request->query('limit', 10);
 
         // Obtener los planes del ciclista
         $planes = PlanEntrenamiento::where('id_ciclista', $idCiclista)->pluck('id');

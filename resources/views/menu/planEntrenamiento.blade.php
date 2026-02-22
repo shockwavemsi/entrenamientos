@@ -12,6 +12,8 @@
 <body>
     <script src="{{ asset('js/menu.js') }}"></script>
     <div id="menu"></div>
+    <br>
+    <br>
     <h1>Planes de Entrenamiento</h1>
 
     <div id="planes"></div>

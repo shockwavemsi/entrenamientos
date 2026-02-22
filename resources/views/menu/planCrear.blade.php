@@ -46,7 +46,6 @@
         <a href="/plan">← Ir a Planes</a>
     </div>
 </body>
-<a href="/bienvenida">Volver al menu</a>
 </body>
 
 </html>
