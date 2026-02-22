@@ -64,6 +64,7 @@ Route::post('/api/bloques/crear-rapido', [BloqueEntrenamientoController::class, 
 // Procesar Sesiones Entrenamientos
 Route::get('/api/sesiones', [SesionEntrenamientoController::class, 'index']);
 Route::get('/sesion', [SesionEntrenamientoController::class, 'mostrarSesiones'])->middleware('auth');
+Route::get('/sesion/{id}', [SesionEntrenamientoController::class, 'buscarSesion'])->middleware('auth');
 Route::delete('/sesion/{id}', [SesionEntrenamientoController::class, 'destroySesionEntrenamiento']);
 Route::get('/sesiones/crear', [SesionEntrenamientoController::class, 'create'])->middleware('auth');
 // Guardar el plan (POST)

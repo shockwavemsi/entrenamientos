@@ -31,11 +31,6 @@
         <label>Descripción:</label>
         <input type="text" name="descripcion" required>
 
-        <label>Completada:</label>
-        <select name="completada">
-            <option value="0">No</option>
-            <option value="1">Sí</option>
-        </select>
 
         <button type="submit">Crear sesión</button>
         <a href="/sesion">Ir a Sesiones →</a>
